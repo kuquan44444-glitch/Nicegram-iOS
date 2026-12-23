@@ -261,3 +261,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "Yazmak yerine konuşun";
 "voiceTyping.hint.subtitle" = "Konuştuğunuz anda sözleriniz metne dönüşür, böylece fikirlerinize odaklanabilirsiniz.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "Beklenmeyen bir hata oluştu.";

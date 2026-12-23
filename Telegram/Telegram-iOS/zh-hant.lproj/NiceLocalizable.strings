@@ -260,3 +260,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "用說的代替打字";
 "voiceTyping.hint.subtitle" = "你一開口，語音就會立刻變成文字，讓你專注在自己的想法上。";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "發生了意外錯誤。";

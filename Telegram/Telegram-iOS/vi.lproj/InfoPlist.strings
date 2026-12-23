@@ -1,0 +1,14 @@
+/* Vietnamese localization of Info.plist permission descriptions. */
+"NSContactsUsageDescription" = "Nicegram sẽ liên tục tải danh bạ lên máy chủ đám mây được mã hóa để bạn có thể kết nối với bạn bè trên các thiết bị.";
+"NSLocationWhenInUseUsageDescription" = "Khi gửi vị trí cho bạn bè, Nicegram cần quyền truy cập vị trí để hiển thị bản đồ.";
+"NSLocationAlwaysAndWhenInUseUsageDescription" = "Khi bạn chọn chia sẻ vị trí trực tiếp trong cuộc trò chuyện, Nicegram cần quyền truy cập vị trí trong nền để cập nhật vị trí trong thời gian chia sẻ.";
+"NSLocationAlwaysUsageDescription" = "Khi chia sẻ vị trí trực tiếp, Nicegram cần quyền truy cập vị trí trong nền để cập nhật vị trí cho bạn bè. Quyền này cũng cần thiết để gửi vị trí từ Apple Watch.";
+"NSCameraUsageDescription" = "Cho phép chụp và chia sẻ ảnh, video cũng như thực hiện cuộc gọi video.";
+"NSPhotoLibraryUsageDescription" = "Cho phép chia sẻ ảnh và video từ thư viện cũng như lưu ảnh và video đã chụp.";
+"NSPhotoLibraryAddUsageDescription" = "Cho phép lưu ảnh và video vào thư viện ảnh.";
+"NSMicrophoneUsageDescription" = "Cho phép ghi và chia sẻ tin nhắn thoại hoặc video có âm thanh.";
+"NSSiriUsageDescription" = "Bạn có thể dùng Siri để gửi tin nhắn.";
+"NSFaceIDUsageDescription" = "Bạn có thể dùng Face ID để mở khóa ứng dụng.";
+"NSMotionUsageDescription" = "Khi bạn gửi vị trí cho bạn bè, Nicegram cần quyền truy cập để hiển thị bản đồ.";
+"NSSpeechRecognitionUsageDescription" = "Cho phép chuyển tin nhắn thoại thành văn bản khi bạn yêu cầu.";
+"NSUserTrackingUsageDescription" = "Nicegram muốn truy cập mã định danh quảng cáo để xác định nguồn cài đặt ứng dụng và cải thiện chất lượng dịch vụ.";

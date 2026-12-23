@@ -1,4 +1,5 @@
 import Foundation
+import NGStrings
 
 public struct MessageError: Error {
     public let message: String
@@ -14,6 +15,6 @@ extension MessageError: LocalizedError {
 
 public extension MessageError {
     static var unknown: MessageError {
-        MessageError(message: NSLocalizedString("Nicegram.Alert.BaseError", comment: ""))
+        MessageError(message: l("Nicegram.Alert.BaseError"))
     }
 }

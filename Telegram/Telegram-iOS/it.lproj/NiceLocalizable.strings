@@ -261,3 +261,6 @@ Il browser selezionato deve essere installato.";
 /*Voice Typing*/
 "voiceTyping.hint.title" = "Parla invece di digitare";
 "voiceTyping.hint.subtitle" = "Le tue parole si trasformano in testo non appena parli, così resti concentrato sulle tue idee.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "Si è verificato un errore imprevisto.";

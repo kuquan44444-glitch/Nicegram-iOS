@@ -1,0 +1,16 @@
+/* Local Vietnamese welcome strings; independent of remote language pack. */
+"Tour.Title1" = "Nicegram";
+"Tour.Text1" = "Ứng dụng trò chuyện đáp ứng nhu cầu của bạn.\nTrải nghiệm **Telegram** tiện lợi hơn.";
+"Tour.Title2" = "Nhanh chóng";
+"Tour.Text2" = "Mã nguồn **Nicegram** được tối ưu\nđể gửi tin nhắn nhanh hơn.";
+"Tour.Title3" = "Mạnh mẽ";
+"Tour.Text3" = "**Nicegram** cung cấp tiện ích để\nquản lý cuộc trò chuyện và phương tiện.";
+"Tour.Title4" = "Bảo mật";
+"Tour.Text4" = "**Nicegram** hỗ trợ bảo mật khi sử dụng.\nBạn có thể xem mã nguồn công khai.";
+"Tour.Title5" = "Đám mây";
+"Tour.Text5" = "**Nicegram** cho phép truy cập\ntin nhắn từ nhiều thiết bị.";
+"Tour.Title6" = "Nhiều tiện ích";
+"Tour.Text6" = "Khám phá các tính năng bổ sung của **Nicegram**.\nỨng dụng sử dụng API Telegram.";
+"Tour.StartButton" = "Bắt đầu nhắn tin";
+"VoiceOver.Common.Page" = "Trang";
+"Items.NOfM" = "%1$@ trên %2$@";

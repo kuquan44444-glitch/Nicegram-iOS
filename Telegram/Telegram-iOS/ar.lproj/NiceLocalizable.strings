@@ -262,3 +262,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "تحدّث بدلًا من الكتابة";
 "voiceTyping.hint.subtitle" = "ستتحوّل كلماتك إلى نصّ فور أن تتحدّث، لتبقى مُركّزًا على أفكارك.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "حدث خطأ غير متوقع.";

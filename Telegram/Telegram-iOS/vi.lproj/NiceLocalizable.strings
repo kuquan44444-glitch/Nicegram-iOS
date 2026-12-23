@@ -5,22 +5,22 @@
 "Nicegram.EULA" = "Thỏa thuận giấy phép người dùng cuối";
 
 /*ChatFilter*/
-"ChatFilter.Bots" = "Bots";
+"ChatFilter.Bots" = "Bot";
 "ChatFilter.Channels" = "Kênh";
 "ChatFilter.Private" = "Người dùng";
 "ChatFilter.Groups" = "Nhóm";
 "ChatFilter.Unread" = "Chưa đọc";
-"ChatFilter.Unmuted" = "Không tắt âm";
+"ChatFilter.Unmuted" = "Bật thông báo";
 "ChatFilter.Favourites" = "Yêu thích";
 
 /*Nice Features*/
 "NiceFeatures.Title" = "Nicegram";
-"NiceFeatures.Tabs.Header" = "THẺ";
-"NiceFeatures.Tabs.ShowCalls" = "Hiển Thị Tab Cuộc Gọi";
-"NiceFeatures.Tabs.ShowContacts" = "Hiển thị Thẻ Danh bạ";
-"NiceFeatures.ChatScreen.Header" = "MÀN HÌNH CHAT";
-"NiceFeatures.ChatScreen.AnimatedStickers" = "Nhãn dán Động";
-"NiceFeatures.useBackCam" = "Sử dụng camera sau (Video Tròn)";
+"NiceFeatures.Tabs.Header" = "TAB";
+"NiceFeatures.Tabs.ShowCalls" = "Hiển thị tab Cuộc gọi";
+"NiceFeatures.Tabs.ShowContacts" = "Hiển thị tab Danh bạ";
+"NiceFeatures.ChatScreen.Header" = "MÀN HÌNH TRÒ CHUYỆN";
+"NiceFeatures.ChatScreen.AnimatedStickers" = "Nhãn dán động";
+"NiceFeatures.useBackCam" = "Dùng camera sau (video tròn)";
 "NiceFeatures.Other" = "Khác";
 
 "NiceFeatures.Folders.Header" = "THƯ MỤC";
@@ -35,124 +35,124 @@
 "Chat.SaveToCloud" = "Lưu";
 
 /*Open Pin*/
-"Chat.OpenPin" = "Hiển thị Pin";
+"Chat.OpenPin" = "Hiển thị tin nhắn đã ghim";
 "ChatFilter.Admin" = "Quản trị viên";
 "NiceFeatures.Notifications.Fix" = "Tắt thông báo không mong muốn";
-"NiceFeatures.Filters.Header" = "BỘ LỌC (THẺ)";
-"NiceFeatures.Filters.ShowBadge" = "Hiển thị Huy hiệu (Bộ lọc)";
-"NiceFeatures.UseClassicInfoUi" = "Sử dụng giao diện thông tin Chat cổ điển";
+"NiceFeatures.Filters.Header" = "BỘ LỌC (TAB)";
+"NiceFeatures.Filters.ShowBadge" = "Hiển thị số thông báo (bộ lọc)";
+"NiceFeatures.UseClassicInfoUi" = "Dùng giao diện thông tin trò chuyện cổ điển";
 
 /*Common*/
 "Common.ExitNow" = "Thoát ngay";
-"Common.Later" = "Sau";
-"Chat.ForwardAsCopy" = "Chuyển tiếp dưới dạng sao chép";
+"Common.Later" = "Để sau";
+"Chat.ForwardAsCopy" = "Chuyển tiếp dưới dạng bản sao";
 
 /*Folder*/
 "Folder.DefaultName" = "Thư mục";
-"Folder.New" = "Thư mục Mới";
+"Folder.New" = "Thư mục mới";
 "Folder.Created" = "Thư mục đã được tạo";
-"Folder.AddToExisting" = "Thêm vào Thư mục hiện có";
+"Folder.AddToExisting" = "Thêm vào thư mục hiện có";
 "Folder.Updated" = "Thư mục đã được cập nhật";
-"Folder.Create" = "Tạo Thư mục...";
-"Folder.Create.Name" = "Tên Thư mục";
+"Folder.Create" = "Tạo thư mục...";
+"Folder.Create.Name" = "Tên thư mục";
 "Folder.Create.Placeholder" = "Thư mục...";
 "NiceFeatures.HideNumber" = "Ẩn số điện thoại trong cài đặt";
 
 /*NGWeb*/
-"NGWeb.Blocked" = "Không khả dụng trong Nicegram do Hướng dẫn của App Store";
+"NGWeb.Blocked" = "Không khả dụng trong Nicegram do quy định của App Store";
 
 /*Browser*/
 /*Please, Go to «Data & Storage» to configure default browser*/
-"NiceFeatures.Use.DataStorage" = "Vui lòng sử dụng «%1» để cấu hình trình duyệt mặc định";
-"NiceFeatures.Browser.Header" = "URL";
+"NiceFeatures.Use.DataStorage" = "Vui lòng dùng «%1» để thiết lập trình duyệt mặc định";
+"NiceFeatures.Browser.Header" = "LIÊN KẾT";
 "NiceFeatures.Browser.UseBrowser" = "Mở liên kết trong trình duyệt";
 "NiceFeatures.Browser.UseBrowserNotice" = "Nicegram sẽ mở liên kết trong trình duyệt ngoài thay vì trong ứng dụng. Trình duyệt đã chọn phải được cài đặt.";
 "ChatFilter.Missed" = "Bỏ lỡ";
 
 /*Premium*/
 "Premium.Title" = "Premium";
-"Premium.UnlimitedPins.Header" = "GHIM CHAT KHÔNG GIỚI HẠN";
-"Premium.SyncPins" = "Đồng bộ Ghim Chat";
-"Premium.SyncPins.Notice.ON" = "Nếu bạn thay đổi ghim chat trong ứng dụng khác, chúng SẼ THAY ĐỔI trong Nicegram.";
-"Premium.SyncPins.Notice.OFF" = "Nếu bạn thay đổi ghim chat trong ứng dụng khác, chúng SẼ KHÔNG THAY ĐỔI trong Nicegram.";
+"Premium.UnlimitedPins.Header" = "GHIM CUỘC TRÒ CHUYỆN KHÔNG GIỚI HẠN";
+"Premium.SyncPins" = "Đồng bộ cuộc trò chuyện đã ghim";
+"Premium.SyncPins.Notice.ON" = "Nếu thay đổi cuộc trò chuyện đã ghim trong ứng dụng khác, thay đổi sẽ được đồng bộ vào Nicegram.";
+"Premium.SyncPins.Notice.OFF" = "Nếu thay đổi cuộc trò chuyện đã ghim trong ứng dụng khác, Nicegram sẽ không đồng bộ thay đổi đó.";
 "Premium.Missed.Header" = "Tin nhắn bị bỏ lỡ";
 "Premium.Missed" = "Thông báo về tin nhắn bỏ lỡ";
-"Premium.Missed.Notice" = "Khi bạn mở ứng dụng sau một khoảng thời gian dài (ngủ, đang học, v.v.), Nicegram sẽ thông báo cho bạn về các tin nhắn cá nhân chưa đọc và các thông báo nhắc.";
-"Folder.DeleteAsk" = "Xóa Thư mục";
-"Folder.NeedPremium" = "Thư mục này chỉ khả dụng với Premium. Bạn có thể nhận Premium hoặc xóa Thư mục bằng cách vuốt.";
+"Premium.Missed.Notice" = "Khi mở ứng dụng sau một thời gian dài (ngủ, học tập...), Nicegram sẽ thông báo về tin nhắn riêng chưa đọc và các lượt nhắc đến bạn.";
+"Folder.DeleteAsk" = "Xóa thư mục";
+"Folder.NeedPremium" = "Thư mục này chỉ khả dụng với Premium. Bạn có thể mua Premium hoặc vuốt để xóa thư mục.";
 "Common.SupportChatUsername" = "nicegramchat";
-"Common.FAQ.Button" = "Câu hỏi Thường gặp Nicegram";
+"Common.FAQ.Button" = "Câu hỏi thường gặp về Nicegram";
 "IAP.Premium.Title" = "Premium";
-"IAP.Premium.Subtitle" = "Các tính năng độc nhất mà bạn không thể từ chối!";
-"IAP.Premium.Activated" = "Premium đã kích hoạt!";
-"IAP.Common.Restore" = "Khôi phục Mua sắm";
+"IAP.Premium.Subtitle" = "Những tính năng độc đáo không thể bỏ qua!";
+"IAP.Premium.Activated" = "Đã kích hoạt Premium!";
+"IAP.Common.Restore" = "Khôi phục giao dịch mua";
 "IAP.Common.CantPay" = "Xin lỗi, bạn không thể thực hiện mua hàng do hạn chế của thiết bị hoặc tài khoản.";
-"IAP.Common.ErrorFetch" = "Xin lỗi, không thể truy xuất mua hàng từ App Store.";
+"IAP.Common.ErrorFetch" = "Không thể tải thông tin giao dịch mua từ App Store.";
 "IAP.Common.Congrats" = "Chúc mừng!";
-"IAP.Common.ValidateError" = "Xin lỗi, không thể xác nhận mua hàng của bạn.";
-"IAP.Common.Connecting" = "Kết nối đến AppStore...";
+"IAP.Common.ValidateError" = "Không thể xác minh giao dịch mua của bạn.";
+"IAP.Common.Connecting" = "Đang kết nối với App Store...";
 "Premium.OnetapTranslate" = "Nút dịch nhanh";
-"Premium.IgnoreTranslate.Title" = "Ngôn ngữ bị bỏ qua";
+"Premium.IgnoreTranslate.Title" = "Ngôn ngữ bỏ qua";
 "Premium.IgnoreTranslate.Header" = "Nút dịch nhanh sẽ BỊ TẮT cho các ngôn ngữ bạn chọn bên dưới.";
 "Premium.RecordAllCalls" = "Ghi lại tất cả cuộc gọi";
 
 /*Manage Filters*/
-"ManageFilters.Title" = "Quản lý Thẻ";
-"ManageFilters.Header" = "CẤU HÌNH BỘ LỌC KHẢ DỤNG";
+"ManageFilters.Title" = "Quản lý tab";
+"ManageFilters.Header" = "THIẾT LẬP BỘ LỌC KHẢ DỤNG";
 
 "Messages.Translate" = "Dịch";
-"Messages.UndoTranslate" = "Hoàn tác Dịch";
-"Messages.TranslateError" = "Xin lỗi, không thể dịch.";
-"Messages.SelectAllFromUser" = "Chọn Tất cả Từ Người dùng Này";
-"Messages.ToLanguage" = "Sang Ngôn ngữ";
-"Messages.ToLanguage.WithCode" = "Sang Ngôn ngữ: %@";
-"Messages.TranslateError.ToLanguageNotFound" = "Không thể xác định ngôn ngữ bạn muốn dịch văn bản thành. Vui lòng chọn thủ công và thử lại.";
-"Messages.ReplyPrivately" = "Trả lời Riêng tư";
-"Messages.DeleteAllSystemMessages" = "Xóa Tất cả";
+"Messages.UndoTranslate" = "Hoàn tác bản dịch";
+"Messages.TranslateError" = "Không thể dịch lúc này.";
+"Messages.SelectAllFromUser" = "Chọn tất cả từ người dùng này";
+"Messages.ToLanguage" = "Dịch sang ngôn ngữ";
+"Messages.ToLanguage.WithCode" = "Dịch sang: %@";
+"Messages.TranslateError.ToLanguageNotFound" = "Không thể xác định ngôn ngữ đích. Vui lòng chọn ngôn ngữ và thử lại.";
+"Messages.ReplyPrivately" = "Trả lời riêng";
+"Messages.DeleteAllSystemMessages" = "Xóa tất cả";
 
 /*NG Lab Registration Date*/
-"NGLab.RegDate.Btn" = "Nhận Ngày Đăng ký";
-"NGLab.RegDate.Title" = "Ngày Đăng ký";
-"NGLab.RegDate.Notice" = "Đây là ngày gần đúng";
+"NGLab.RegDate.Btn" = "Xem ngày đăng ký";
+"NGLab.RegDate.Title" = "Ngày đăng ký";
+"NGLab.RegDate.Notice" = "Đây là ngày ước tính";
 "NGLab.RegDate.MenuItem" = "đã đăng ký";
-"NGLab.RegDate.FetchError" = "Xin lỗi, không thể lấy ngày đăng ký.";
+"NGLab.RegDate.FetchError" = "Không thể lấy ngày đăng ký.";
 "NGLab.BadDeviceToken" = "[iOS 11 +] Không thể xác minh thiết bị.";
 
 /*Backup Settings*/
-"NiceFeatures.BackupIcloud" = "Đồng bộ Cài đặt & Thư mục với iCloud";
-"NiceFeatures.BackupSettings" = "Sao lưu Cài đặt & Thư mục";
+"NiceFeatures.BackupIcloud" = "Đồng bộ cài đặt và thư mục với iCloud";
+"NiceFeatures.BackupSettings" = "Sao lưu cài đặt và thư mục";
 "NiceFeatures.BackupSettings.Notice" = "Tạo tệp sao lưu. Nhấn vào tệp để khôi phục.";
-"NiceFeatures.BackupSettings.Done" = "Sao lưu đã gửi vào Tin nhắn đã lưu";
+"NiceFeatures.BackupSettings.Done" = "Đã gửi bản sao lưu vào Tin nhắn đã lưu";
 "NiceFeatures.BackupSettings.Error" = "Lỗi khi tạo sao lưu";
 
-"NiceFeatures.RestoreSettings.Done" = "Thư mục & Cài đặt đã được khôi phục thành công";
+"NiceFeatures.RestoreSettings.Done" = "Đã khôi phục cài đặt và thư mục";
 "NiceFeatures.RestoreSettings.Error" = "Lỗi khôi phục cài đặt. Tệp có thể bị hỏng";
 
 /*Preview Mode*/
-"Gmod.Restricted" = "Bạn không thể gửi tin nhắn trong Chế độ Xem trước.";
-"Gmod.Unavailable" = "Chế độ Xem trước Không khả dụng";
-"Gmod.Disable.Notice" = "Khả năng nhìn thấy lần cuối của bạn sẽ được đặt thành «%1»";
-"Gmod" = "Chế độ Xem trước";
-"Gmod.Enable" = "Bật Chế độ Xem trước?";
-"Gmod.Disable" = "Tắt Chế độ Xem trước?";
+"Gmod.Restricted" = "Bạn không thể gửi tin nhắn trong chế độ xem trước.";
+"Gmod.Unavailable" = "Chế độ xem trước không khả dụng";
+"Gmod.Disable.Notice" = "Trạng thái lần cuối trực tuyến của bạn sẽ được đặt thành «%1»";
+"Gmod" = "Chế độ xem trước";
+"Gmod.Enable" = "Bật chế độ xem trước?";
+"Gmod.Disable" = "Tắt chế độ xem trước?";
 
-"ShowNicegramButtonInChat" = "Hiển thị nút Nicegram trong chat";
-"ShowAIShortcutsInChat" = "Hiển thị Phím tắt AI trong Chat";
-"SendWithKb" = "Gửi bằng phím «Xuống dòng»";
-"NiceFeatures.ShowGmodIcon" = "Hiển thị biểu tượng Chế độ Xem trước";
-"Gmod.OpenChatQ" = "Mở chat?";
-"Gmod.OpenChatNotice" = "Chat sẽ được đánh dấu là \"đã đọc\", nhưng bạn có thể xem trước chat bằng cách nhấn giữ (force-touch)";
-"Gmod.OpenChatBtn" = "Có, mở chat";
+"ShowNicegramButtonInChat" = "Hiển thị nút Nicegram trong trò chuyện";
+"ShowAIShortcutsInChat" = "Hiển thị phím tắt AI trong trò chuyện";
+"SendWithKb" = "Gửi bằng phím Enter";
+"NiceFeatures.ShowGmodIcon" = "Hiển thị biểu tượng chế độ xem trước";
+"Gmod.OpenChatQ" = "Mở cuộc trò chuyện?";
+"Gmod.OpenChatNotice" = "Cuộc trò chuyện sẽ được đánh dấu là \"đã đọc\", nhưng bạn có thể nhấn giữ để xem trước.";
+"Gmod.OpenChatBtn" = "Mở cuộc trò chuyện";
 "Gmod.DisableBtn" = "Tắt cảnh báo";
 
-"NicegramSettings.Other.hidePhoneInSettingsNotice" = "Số của bạn sẽ chỉ ẩn trong giao diện. Để ẩn số với người khác, vui lòng sử dụng cài đặt Quyền riêng tư.";
-"NicegramSettings.Other.showProfileId" = "Hiển thị ID Hồ sơ";
-"NicegramSettings.Other.showRegDate" = "Hiển thị Ngày Đăng ký";
-"NicegramSettings.RoundVideos.DownloadVideos" = "Tải video xuống Thư viện";
-"Premium.OnetapTranslate.UseIgnoreLanguages" = "Bỏ qua Ngôn ngữ";
-"Premium.OnetapTranslate.UseIgnoreLanguages.Note" = "Ứng dụng phát hiện ngôn ngữ của từng tin nhắn trên thiết bị của bạn. Đây là một tác vụ hiệu suất cao có thể ảnh hưởng đến tuổi thọ pin của bạn.";
+"NicegramSettings.Other.hidePhoneInSettingsNotice" = "Số điện thoại chỉ được ẩn trong giao diện của bạn. Để ẩn với người khác, hãy dùng cài đặt quyền riêng tư.";
+"NicegramSettings.Other.showProfileId" = "Hiển thị ID hồ sơ";
+"NicegramSettings.Other.showRegDate" = "Hiển thị ngày đăng ký";
+"NicegramSettings.RoundVideos.DownloadVideos" = "Lưu video vào thư viện ảnh";
+"Premium.OnetapTranslate.UseIgnoreLanguages" = "Bỏ qua ngôn ngữ";
+"Premium.OnetapTranslate.UseIgnoreLanguages.Note" = "Ứng dụng nhận dạng ngôn ngữ từng tin nhắn trên thiết bị. Tác vụ này có thể tốn tài nguyên và ảnh hưởng thời lượng pin.";
 "Premium.rememberFolderOnExit" = "Ghi nhớ thư mục hiện tại khi thoát";
-"NicegramSettings.ShowKeywords" = "Hiển thị Thư mục cho Từ khóa";
+"NicegramSettings.ShowKeywords" = "Hiển thị thư mục từ khóa";
 
 /*Registration Date*/
 "NiceFeatures.RegDate.OlderThan" = "Cũ hơn";
@@ -160,43 +160,43 @@
 "NiceFeatures.RegDate.NewerThan" = "Mới hơn";
 
 /*Quick Replies*/
-"NiceFeatures.QuickReplies" = "Phản hồi Nhanh";
-"NiceFeatures.QuickReplies.Description" = "Bạn có thể thêm số lượng phản hồi không giới hạn bằng cách sử dụng nút bên dưới. Để sử dụng phản hồi nhanh, nhập **ký hiệu \"&\"** vào trường nhập tin nhắn.";
-"NiceFeatures.QuickReplies.AddNew" = "Thêm Mới";
+"NiceFeatures.QuickReplies" = "Trả lời nhanh";
+"NiceFeatures.QuickReplies.Description" = "Bạn có thể thêm không giới hạn mẫu trả lời bằng nút bên dưới. Để dùng trả lời nhanh, nhập **ký hiệu \"&\"** vào ô soạn tin.";
+"NiceFeatures.QuickReplies.AddNew" = "Thêm mới";
 "NiceFeatures.QuickReplies.Placeholder" = "Nhập văn bản";
 
 /*Telegram Premium*/
-"TelegramPremium.Description" = "Rất tiếc, bạn không thể nhận các Tính năng Telegram Premium khi đang đăng nhập vào ứng dụng Nicegram. Vui lòng chuyển đến ứng dụng chính thức của Telegram và đăng ký Telegram Premium. Khi bạn quay lại Nicegram, tất cả các Tính năng Premium sẽ khả dụng để sử dụng.";
+"TelegramPremium.Description" = "Bạn không thể mua Telegram Premium trực tiếp trong Nicegram. Hãy đăng ký trong ứng dụng Telegram chính thức. Khi quay lại Nicegram, bạn có thể sử dụng các tính năng Telegram Premium theo gói đã mua.";
 
 /*Double Bottom*/
-"DoubleBottom.Title" = "Double bottom";
-"DoubleBottom.Description" = "Để kích hoạt tính năng này, bạn nên có nhiều hơn một tài khoản và bật Mã khóa (đi tới Cài đặt → Quyền riêng tư & Bảo mật → Mã khóa)";
-"DoubleBottom.Enabled.Title" = "Double Bottom đã được kích hoạt";
-"DoubleBottom.Enabled.Description" = "Vui lòng nhớ mã khóa bạn vừa thiết lập và khởi động lại ứng dụng để Double Bottom hoạt động tốt";
+"DoubleBottom.Title" = "Tài khoản ẩn";
+"DoubleBottom.Description" = "Để bật tính năng này, bạn cần có nhiều hơn một tài khoản và bật khóa bằng mật mã (Cài đặt → Quyền riêng tư và bảo mật → Mật mã).";
+"DoubleBottom.Enabled.Title" = "Đã bật tài khoản ẩn";
+"DoubleBottom.Enabled.Description" = "Hãy ghi nhớ mật mã vừa đặt, sau đó khởi động lại ứng dụng để tính năng tài khoản ẩn hoạt động.";
 "DoubleBottom.Enabled.OK" = "OK";
-"DoubleBottom.Passcode.Error" = "Vui lòng thiết lập một mã khác với mã bạn sử dụng cho Khóa mã";
+"DoubleBottom.Passcode.Error" = "Hãy đặt mật mã khác với mật mã khóa ứng dụng.";
 
 /*Rounded Videos*/
-"RoundedVideos.ButtonTitle" = "Gửi dưới dạng Video Tròn";
-"RoundedVideos.MoreButtonTooltip" = "Chuyển đổi video vuông để gửi dưới dạng vòng tròn chỉ với một lần nhấn.";
-"RoundedVideos.SendButtonTooltip" = "Nhấn giữ để gửi video của bạn dưới dạng vòng tròn phong cách.";
+"RoundedVideos.ButtonTitle" = "Gửi dưới dạng video tròn";
+"RoundedVideos.MoreButtonTooltip" = "Chuyển video vuông thành video tròn chỉ bằng một lần chạm.";
+"RoundedVideos.SendButtonTooltip" = "Nhấn giữ để gửi dưới dạng video tròn.";
 
 /*Confirm Call*/
-"ConfirmCall.Desc" = "Bạn có chắc chắn muốn thực hiện cuộc gọi không?";
+"ConfirmCall.Desc" = "Bạn có muốn thực hiện cuộc gọi không?";
 
 /*Hidden Chats*/
 "ChatContextMenu.Hide" = "Ẩn";
 "ChatContextMenu.Unhide" = "Bỏ ẩn";
-"HiddenChatsTooltip" = "Nhấn giữ nút này để tiết lộ các cuộc chat bí mật bị ẩn";
+"HiddenChatsTooltip" = "Nhấn giữ nút này để hiển thị các cuộc trò chuyện đã ẩn.";
 
 /*Data Sharing*/
-"NicegramSettings.ShareBotsToggle" = "Chia sẻ thông tin bots";
+"NicegramSettings.ShareBotsToggle" = "Chia sẻ thông tin bot";
 "NicegramSettings.ShareChannelsToggle" = "Chia sẻ thông tin kênh";
 "NicegramSettings.ShareStickersToggle" = "Chia sẻ thông tin nhãn dán";
 "NicegramSettings.ShareData.Note" = "Tham gia đóng góp vào wikipedia toàn diện nhất về các kênh và nhóm Telegram bằng cách tự động gửi thông tin kênh và liên kết vào cơ sở dữ liệu của chúng tôi. Chúng tôi không kết nối hồ sơ telegram của bạn và kênh và không chia sẻ dữ liệu cá nhân của bạn.";
 
 /*Call Record*/
-"NicegramCallRecord.Record" = "Ghi";
+"NicegramCallRecord.Record" = "Ghi âm";
 "NicegramCallRecord.Stop" = "Dừng";
 "NicegramCallRecord.StopAlertTitle" = "Dừng ghi âm";
 "NicegramCallRecord.StopAlertDescription" = "Bạn có muốn dừng ghi âm cuộc gọi này không?";
@@ -204,21 +204,21 @@
 "NicegramCallRecord.StopAlertButtonCancel" = "Hủy";
 
 /*Feed*/
-"NicegramFeed.Title" = "Nguồn";
-"NicegramFeed.Add" = "Thêm vào Nguồn cấp";
-"NicegramFeed.Remove" = "Xóa khỏi Nguồn cấp";
+"NicegramFeed.Title" = "Bảng tin";
+"NicegramFeed.Add" = "Thêm vào bảng tin";
+"NicegramFeed.Remove" = "Xóa khỏi bảng tin";
 
 /*SpeechToText*/
-"NicegramSpeechToText.Language.Title" = "Nói thành Văn bản";
-"NicegramSpeechToText.Language.Choose" = "Chọn ngôn ngữ để nhận diện";
-"NicegramSpeechToText.SelectLanguage" = "Chọn Ngôn ngữ";
-"NicegramSpeechToText.NotAvailable" = "Nhận diện nói thành văn bản hiện không khả dụng";
-"NicegramSpeechToText.AuthorisationError" = "Nhận diện nói thành văn bản không khả dụng do cài đặt quyền. Hãy cho phép truy cập cho Nicegram trong Cài đặt thiết bị → Quyền riêng tư & Bảo mật → Nhận diện Giọng nói";
+"NicegramSpeechToText.Language.Title" = "Chuyển giọng nói thành văn bản";
+"NicegramSpeechToText.Language.Choose" = "Chọn ngôn ngữ nhận dạng";
+"NicegramSpeechToText.SelectLanguage" = "Chọn ngôn ngữ";
+"NicegramSpeechToText.NotAvailable" = "Tính năng nhận dạng giọng nói hiện không khả dụng.";
+"NicegramSpeechToText.AuthorisationError" = "Chưa có quyền nhận dạng giọng nói. Hãy cho phép Nicegram trong Cài đặt thiết bị → Quyền riêng tư và bảo mật → Nhận dạng giọng nói.";
 
 /*Stars Purchase*/
 "StarsPurchase.GetStars" = "Nhận sao (Đa chuỗi & không cần KYC)";
-"StarsPurchase.GetOnFragment" = "Lấy trên Fragment";
-"StarsPurchase.GetOnTelegram" = "Lấy trên Telegram";
+"StarsPurchase.GetOnFragment" = "Mua trên Fragment";
+"StarsPurchase.GetOnTelegram" = "Mua trên Telegram";
 
 /*Spy On Friends*/
 "SpyOnFriends.Title" = "Hoạt động";
@@ -227,31 +227,31 @@
 "GodsEye.Title" = "God’s Eye";
 
 /*Keywords*/
-"NicegramKeywords.Title" = "✨Từ khóa✨";
+"NicegramKeywords.Title" = "✨ Từ khóa ✨";
 "NicegramKeywords.TitleNoEmoji" = "Từ khóa";
-"NicegramKeywords.Tooltip" = "Giám sát tin nhắn đến cho các từ khóa cụ thể";
+"NicegramKeywords.Tooltip" = "Theo dõi tin nhắn đến có chứa từ khóa cụ thể.";
 "NicegramKeywords.TrackUpdates" = "Theo dõi cập nhật \"%@\"";
-"NicegramKeywords.TrackEnabled" = "Theo dõi đã được kích hoạt cho cập nhật \"%@\"!";
+"NicegramKeywords.TrackEnabled" = "Đã bật theo dõi cập nhật \"%@\"!";
 
 /*Accounts Backup*/
 "AccountsBackup.SectionHeader" = "Tài khoản";
-"AccountsBackup.ICloudBackupEnabled" = "Sao lưu iCloud";
+"AccountsBackup.ICloudBackupEnabled" = "Sao lưu lên iCloud";
 "AccountsBackup.ImportFromICloud" = "Nhập từ iCloud";
 "AccountsBackup.ImportFromFile" = "Nhập từ tệp";
-"AccountsBackup.ExportAsFile" = "Xuất dưới dạng tệp";
+"AccountsBackup.ExportAsFile" = "Xuất thành tệp";
 "AccountsBackup.DeleteSessions" = "Xóa các phiên";
 
 /*Privacy Settings Recommendation*/
-"NicegramSettings.AccountPrivacy.Button" = "Cập Nhật Quyền Riêng Tư Tài Khoản";
-"NicegramSettings.AccountPrivacy.Alert.Title" = "Áp Dụng Cài Đặt Quyền Riêng Tư Được Khuyến Nghị?";
-"NicegramSettings.AccountPrivacy.Alert.Body" = "Áp dụng cài đặt quyền riêng tư và bảo mật được khuyến nghị cho tài khoản của bạn. Bạn có thể thay đổi chúng sau tại Cài Đặt → Quyền Riêng Tư & Bảo Mật";
-"NicegramSettings.AccountPrivacy.Alert.Apply" = "Áp Dụng";
+"NicegramSettings.AccountPrivacy.Button" = "Cập nhật quyền riêng tư tài khoản";
+"NicegramSettings.AccountPrivacy.Alert.Title" = "Áp dụng cài đặt quyền riêng tư đề xuất?";
+"NicegramSettings.AccountPrivacy.Alert.Body" = "Áp dụng cài đặt quyền riêng tư và bảo mật được đề xuất cho tài khoản của bạn. Bạn có thể đổi lại sau trong Cài đặt → Quyền riêng tư và bảo mật.";
+"NicegramSettings.AccountPrivacy.Alert.Apply" = "Áp dụng";
 "NicegramSettings.AccountPrivacy.Alert.Cancel" = "Hủy";
 
 /*WhiteBridge*/
 "whitebridge.profile.button" = "WhiteBridge";
 "whitebridge.profile.hint" = "Nhận tổng quan có cấu trúc về thông tin công khai được tìm thấy trực tuyến — hồ sơ, lý lịch, hoạt động xã hội và hơn thế nữa!";
-"whitebridge.chats.quick.action" = "Xem Báo Cáo WhiteBridge";
+"whitebridge.chats.quick.action" = "Xem báo cáo WhiteBridge";
 
 /*AI Reply*/
 "aiReply.contextMenu.title" = "Soạn câu trả lời";
@@ -260,3 +260,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "Nói thay vì gõ";
 "voiceTyping.hint.subtitle" = "Lời bạn nói sẽ lập tức chuyển thành văn bản ngay khi bạn cất tiếng, giúp bạn tập trung vào ý tưởng.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "Đã xảy ra lỗi không mong muốn.";

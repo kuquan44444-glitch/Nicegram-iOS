@@ -10,7 +10,7 @@ swift_library(
         "-warnings-as-errors",
     ],
     deps = [
-
+        "//Nicegram/NGStrings:NGStrings",
     ],
     visibility = ["//visibility:public"],
 

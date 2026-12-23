@@ -28,7 +28,7 @@ public extension CallRecordable {
                     summaryState: summaryState.awaitForFirstValue()
                 ).get()
                 
-                var result = "Group Call"
+                var result = context.sharedContext.currentPresentationData.with { $0.strings.Call_GenericGroupCallTitle }
                 if let title, !title.isEmpty {
                     result += "-\(title)"
                 }
@@ -76,10 +76,11 @@ private struct CallTitleProvider {
             
             if otherCount == 0 {
                 return membersString
-            } else if otherCount == 1 {
-                return "\(membersString) and 1 other"
+            } else if otherCount > 0, !membersString.isEmpty {
+                let strings = context.sharedContext.currentPresentationData.with { $0.strings }
+                return strings.Call_IncomingGroupCallTitle_Multiple(Int32(clamping: otherCount)).replacingOccurrences(of: "{}", with: membersString)
             } else {
-                return "\(membersString) and \(otherCount) others"
+                return membersString
             }
         } catch {
             return nil

@@ -1,0 +1,8 @@
+/* Vietnamese localization of Settings.bundle */
+"Reset.Title" = "KHẮC PHỤC SỰ CỐ";
+"Reset.Toggle" = "Xóa bộ nhớ đệm ở lần mở tiếp theo";
+"Reset.Notice" = "Dùng khi ứng dụng bị treo hoặc không mở được. Thao tác này không đăng xuất tài khoản của bạn.";
+
+"Export.Title" = "Xuất cơ sở dữ liệu";
+"Export.Toggle" = "Xuất cơ sở dữ liệu dạng văn bản thuần ở lần mở tiếp theo";
+"Export.Notice" = "Ứng dụng sẽ xuất cơ sở dữ liệu để bạn có thể tải xuống và khôi phục một số dữ liệu. Xuất thủ công vào Tin nhắn đã lưu qua menu gỡ lỗi.";

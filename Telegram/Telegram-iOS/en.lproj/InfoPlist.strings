@@ -10,3 +10,6 @@
 "NSMicrophoneUsageDescription" = "We need this so that you can record and share voice messages and videos with sound.";
 "NSSiriUsageDescription" = "You can use Siri to send messages.";
 "NSFaceIDUsageDescription" = "You can use Face ID to unlock the app.";
+"NSMotionUsageDescription" = "When you send your location to your friends, Nicegram needs access to show them a map.";
+"NSSpeechRecognitionUsageDescription" = "We need this to transcribe audio messages on your request.";
+"NSUserTrackingUsageDescription" = "We would like to access your advertising ID to identify the source of app installation and provide you with a high quality service.";

@@ -281,6 +281,7 @@ filegroup(
     name = "AppStringResources",
     srcs = [
         "Telegram-iOS/en.lproj/Localizable.strings",
+        "Telegram-iOS/vi.lproj/NGIntro.strings",
     ] + [
         "{}.lproj/Localizable.strings".format(language) for language in empty_languages
     # Nicegram NGStrings, NiceLocalizable.strings added

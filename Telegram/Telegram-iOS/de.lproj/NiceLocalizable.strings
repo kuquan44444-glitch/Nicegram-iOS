@@ -260,3 +260,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "Sprich, statt zu tippen";
 "voiceTyping.hint.subtitle" = "Deine Worte werden sofort in Text umgewandelt, sobald du sprichst – so bleibst du bei deinen Ideen.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "Ein unerwarteter Fehler ist aufgetreten.";

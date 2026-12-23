@@ -262,3 +262,6 @@
 /*Voice Typing*/
 "voiceTyping.hint.title" = "타이핑 대신 말해 보세요";
 "voiceTyping.hint.subtitle" = "말하는 즉시 음성이 텍스트로 바뀌어, 생각에 더 집중할 수 있어요.";
+
+/* Generic error */
+"Nicegram.Alert.BaseError" = "예기치 않은 오류가 발생했습니다.";
